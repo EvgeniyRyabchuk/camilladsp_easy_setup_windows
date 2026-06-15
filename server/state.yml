@@ -1,0 +1,13 @@
+config_path: C:\Users\sveti\camilladsp1\server\\config.yml
+mute:
+- false
+- false
+- false
+- false
+- false
+volume:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0

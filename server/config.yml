@@ -1,0 +1,66 @@
+description: null
+devices:
+  adjust_period: null
+  capture:
+    channels: 2
+    device: CABLE Output (VB-Audio Virtual Cable)
+    exclusive: null
+    format: null
+    labels: null
+    loopback: null
+    polling: null
+    type: Wasapi
+  capture_samplerate: null
+  chunksize: 1000
+  enable_rate_adjust: null
+  multithreaded: null
+  playback:
+    channels: 2
+    device: "\u0414\u0438\u043D\u0430\u043C\u0438\u043A\u0438 (Realtek(R) Audio)"
+    exclusive: null
+    format: null
+    polling: null
+    type: Wasapi
+  queuelimit: 4
+  rate_measure_interval: null
+  resampler: null
+  samplerate: 48000
+  silence_threshold: null
+  silence_timeout: null
+  stop_on_rate_change: null
+  target_level: null
+  volume_limit: null
+  volume_ramp_time: null
+  worker_threads: null
+filters: null
+mixers:
+  stereo:
+    channels:
+      in: 2
+      out: 2
+    description: null
+    labels: null
+    mapping:
+    - dest: 0
+      mute: null
+      sources:
+      - channel: 0
+        gain: 0
+        inverted: null
+        mute: false
+        scale: null
+    - dest: 1
+      mute: null
+      sources:
+      - channel: 1
+        gain: 0
+        inverted: null
+        mute: false
+        scale: null
+pipeline:
+- bypassed: null
+  description: null
+  name: stereo
+  type: Mixer
+processors: null
+title: null

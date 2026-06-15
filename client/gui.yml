@@ -1,0 +1,13 @@
+camilla_host: "127.0.0.1"
+camilla_port: 1234
+
+bind_address: "127.0.0.1"
+port: 5000
+
+config_dir: ../server
+coeff_dir: ../server
+
+default_config: ../server/config.yml
+statefile_path: ../server/state.yml
+
+gui_config_file: gui.yml
